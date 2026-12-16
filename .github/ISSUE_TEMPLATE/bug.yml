@@ -1,0 +1,42 @@
+name: 🐞 Signaler un problème
+description: Sésame ne fonctionne pas comme prévu
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Merci ! Plus vous donnez de détails, plus vite le problème sera corrigé.
+  - type: dropdown
+    id: systeme
+    attributes:
+      label: Depuis quel système avez-vous lancé Sésame ?
+      options: [Windows 11, Windows 10, Linux]
+    validations: { required: true }
+  - type: dropdown
+    id: interface
+    attributes:
+      label: Quelle version ?
+      options: [Fenêtre graphique, Version texte (terminal)]
+    validations: { required: true }
+  - type: input
+    id: cible
+    attributes:
+      label: Système que vous vouliez installer
+      placeholder: ex. Ubuntu 26.04, Windows 11, fichier ISO de Fedora 44…
+    validations: { required: true }
+  - type: input
+    id: pc
+    attributes:
+      label: Marque et modèle du PC
+      placeholder: ex. HP ProBook 450 G8, VirtualBox 7 (EFI)…
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Que s'est-il passé ?
+      description: Ce que vous avez fait, ce que vous attendiez, ce qui est arrivé.
+    validations: { required: true }
+  - type: textarea
+    id: journal
+    attributes:
+      label: Journal
+      description: "Contenu de `C:\\ProgramData\\Sesame\\journal.txt` (Windows) ou `/var/log/sesame.log` (Linux)."
+      render: text

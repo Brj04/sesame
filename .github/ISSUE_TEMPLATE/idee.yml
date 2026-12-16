@@ -1,0 +1,14 @@
+name: 💡 Proposer une idée
+description: Une fonctionnalité, un système à ajouter au catalogue, une amélioration
+labels: [amélioration]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: Votre idée
+      description: Que voudriez-vous pouvoir faire, et pourquoi ?
+    validations: { required: true }
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Solutions envisagées
