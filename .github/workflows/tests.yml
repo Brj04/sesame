@@ -15,7 +15,7 @@ jobs:
     name: Linux — ShellCheck et tests
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: ShellCheck
         run: shellcheck -S warning sesame.sh sesame-gui.sh tests/test_sesame.sh
       - name: Tests du moteur Linux
@@ -25,7 +25,7 @@ jobs:
     name: Windows — analyse et tests Pester
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Installer Pester 5 et PSScriptAnalyzer
         shell: powershell
         run: |
